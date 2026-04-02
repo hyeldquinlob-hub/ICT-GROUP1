@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SecureCart PH</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #0a1f44, #020d1f);
+    overflow-x: hidden;
+}
+
+/* ✅ HEADER IMAGE */
+header {
+    height: 100vh;
+    background: url("https://i.pinimg.com/736x/93/9c/e6/939ce63d1e34b0a2c2db726fce342d8a.jpg") no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+header h1, header p {
+    position: relative;
+    z-index: 1;
+}
+
+/* Background effects */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0,255,255,0.08) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0,255,255,0.08) 1px, transparent 1px);
+    background-size: 40px 40px;
+    z-index: -2;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(0,255,255,0.4) 2px, transparent 3px);
+    background-size: 80px 80px;
+    animation: moveBg 25s linear infinite;
+    z-index: -1;
+}
+
+@keyframes moveBg {
+    from { transform: translateY(0); }
+    to { transform: translateY(120px); }
+}
+
+header h1 {
+    font-size: 2.7rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 15px rgba(0,255,255,0.7);
+}
+
+/* Nav */
+nav {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.85);
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #00e5ff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #00e5ff;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Sections */
+section {
+    margin: 30px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0,255,255,0.2);
+    transition: 0.4s;
+    animation: fadeIn 1s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(0,255,255,0.3);
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+h2 {
+    color: #00e5ff;
+    border-left: 5px solid #00e5ff;
+    padding-left: 10px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+}
+
+th {
+    background: rgba(0,229,255,0.3);
+}
+
+tr {
+    background: rgba(255,255,255,0.05);
+}
+
+tr:hover {
+    background: rgba(0,229,255,0.2);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>SecureCart: A Platform Against Online Scams</h1>
+<p>Stay Safe While Shopping Online</p>
+</header>
+
+<nav>
+<a href="#intro">Introduction</a>
+<a href="#purpose">Purpose</a>
+<a href="#description">Description</a>
+<a href="#support">Support</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="intro">
+<h2>Introduction</h2>
+<p>Online businesses have made buying and selling more convenient, but they also come with risks such as scams and fraud. Many users encounter fake sellers and misleading offers, leading to financial loss and distrust in online transactions. As digital activities increase, scams continue to evolve, making them harder to detect and prevent.</p>
+
+<h3>Mission</h3>
+<p>Is to raise awareness about online scams and fraud in online businesses by educating people on how to recognize and avoid scams. We aim to help individuals make safer and more informed decisions when engaging in online business.</p>
+
+<h3>Vision</h3>
+<p>Is to create a safe and informed online community where businesses can grow and customers can transact with trust and confidence. Through this project, we hope to encourage responsible use of technology and promote a more secure digital environment for online transactions.</p>
+</section>
+
+<section id="purpose">
+<h2>Purpose</h2>
+<p>The goal of this project is to develop an accessible and affordable platform that protects users from online scams and fraudulent business deals. As online transactions grow, so do risks, making it important to provide tools that help users verify sellers and detect suspicious activities. The platform is designed for long-term use, with continuous updates and improvements to adapt to new threats. It also aims to collaborate with communities and organizations to strengthen digital awareness and security. Ultimately, it seeks to create a safer online environment and rebuild trust in digital transactions.</p>
+</section>
+
+<section id="description">
+<h2>Description</h2>
+<p>This application is an online shopping platform focused on safety and trust. While it functions like a typical e-commerce site, its main feature is protecting users from scams. Key features include:</p>
+
+<ul>
+<li>✔ Seller verification (identity and address details)</li>
+<li>✔ AI-powered fraud detection</li>
+<li>✔ Real-time alerts for suspicious activities</li>
+<li>✔ Scam awareness tools and reporting system</li>
+</ul>
+</section>
+
+<section id="support">
+<h2>Support</h2>
+<p>The Application requires basic resources such as internet access, research materials, and website development tools. Proper planning ensures efficient use of funds to maintain a sustainable and effective system.</p>
+
+<p><strong>Estimated Budget:</strong></p>
+
+<table>
+<tr><th>Category</th><th>Description</th><th>Estimated Cost</th></tr>
+<tr><td>Internet / Load</td><td>Research, communication, testing</td><td>₱3,000 – ₱5,000</td></tr>
+<tr><td>Software / Tools</td><td>Apps, plugins, subscriptions</td><td>₱5,000 – ₱15,000</td></tr>
+<tr><td>Equipment</td><td>Laptop/PC, accessories</td><td>₱20,000 – ₱50,000</td></tr>
+<tr><td>Design Resources</td><td>Icons, images, UI kits</td><td>₱2,000 – ₱5,000</td></tr>
+<tr><td>Domain & Hosting</td><td>Website services</td><td>₱3,000 – ₱10,000</td></tr>
+<tr><td>Testing</td><td>Debugging, QA</td><td>₱2,000 – ₱5,000</td></tr>
+<tr><td>Marketing</td><td>Presentation materials</td><td>₱3,000 – ₱8,000</td></tr>
+<tr><td>Labor</td><td>Team allowance</td><td>₱10,000 – ₱30,000</td></tr>
+<tr><td><b>Total Budget</b></td><td></td><td><b>₱48,000 – ₱128,000</b></td></tr>
+</table>
+</section>
+
+<section id="contact">
+<h2>Contact Information</h2>
+
+<p>For additional details regarding SecureCart PH, please contact our project manager.</p>
+
+<p><strong>Name:</strong> Khayel Amaru D. Quinlob</p>
+<p><strong>Position:</strong> Project Manager</p>
+<p><strong>Email:</strong> kdquinlob0084val@student.fatima.edu.ph</p>
+<p><strong>Phone:</strong> 0924-116-8760</p>
+</section>
+
+<footer>
+<p>&copy; 2026 SecureCart PH</p>
+</footer>
+
+</body>
+</html>
